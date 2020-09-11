@@ -1,0 +1,12 @@
+# node modules paste
+node_modules/
+
+# build paste
+dist/
+
+# next settings
+next-env.d.ts
+
+# yarn files
+yarn.lock
+yarn-error.log*
